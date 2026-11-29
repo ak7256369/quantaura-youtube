@@ -1,0 +1,72 @@
+{
+  "slug": "bitcoin-daily-2026-11-29",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 48,
+  "title": "Bitcoin AI Call — 2026-11-29: HOLD at 55% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-11-29: HOLD at 55% confidence. BTC trading at $59,259. All-time record: 39% over 111 public calls.",
+  "published_at": "2026-11-29T02:02:02+00:00",
+  "updated_at": "2026-11-29T02:02:02+00:00",
+  "date_range": "2026-11-29",
+  "signal": "HOLD",
+  "signal_raw": "HOLD",
+  "confidence_pct": 54.7,
+  "gated": false,
+  "change_pct": -1.54,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "HOLD",
+    "transformer": "HOLD",
+    "kan": "SELL"
+  },
+  "weights": {
+    "kan": 0.3218,
+    "lstm": 0.1875,
+    "transformer": 0.2142,
+    "xgboost": 0.2765
+  },
+  "fear_greed": {
+    "value": 11,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "The K A N model voted to sell this morning, standing alone while every other architecture favored a hold.",
+      "The ensemble issued a HOLD signal at 54.7 percent confidence for a 24-hour horizon.",
+      "Bitcoin sits at 59,259 dollars after a 24-hour move of minus 1.54 percent."
+    ],
+    "days": [
+      "The L S T M, the gradient boosted model, and the transformer each backed hold, leaving SELL probability at 40.8 percent and BUY at 4.5 percent.",
+      "The market reflects Extreme Fear at an index value of 11, alongside a 7-day change of minus 0.4 percent."
+    ],
+    "trend": [
+      "The model's call on November 28 failed when the price shifted minus 1.46 percent.",
+      "That outcome marks a 1-call miss streak for the system.",
+      "Across 111 resolved calls, the model has logged 43 hits and 68 misses, yielding a 38.7 percent accuracy rate."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 111,
+    "hits": 43,
+    "misses": 68,
+    "accuracy_pct": 38.7
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=UQIEfJdc1eo"
+}
