@@ -1,0 +1,137 @@
+{
+  "slug": "bitcoin-model-week-2026-49",
+  "iso_year": 2026,
+  "iso_week": 49,
+  "title": "Bitcoin AI Model Review — Week 49: 2 of 6 Calls Correct",
+  "meta_description": "Week 49 graded: 2 of 6 Bitcoin calls correct (33%). All-time: 38.4% over 112 public calls. Paper portfolio +10.2% vs holding.",
+  "published_at": "2026-11-30T02:05:11+00:00",
+  "updated_at": "2026-11-30T02:05:11+00:00",
+  "date_range": "2026-11-24 to 2026-11-29",
+  "week": {
+    "resolved": 6,
+    "hits": 2,
+    "misses": 4,
+    "accuracy_pct": 33.3,
+    "days": [
+      {
+        "weekday": "Tuesday",
+        "date": "2026-11-24",
+        "signal": "HOLD",
+        "confidence_pct": 60.5,
+        "gated": false,
+        "change_pct": -1.56,
+        "correct": false
+      },
+      {
+        "weekday": "Wednesday",
+        "date": "2026-11-25",
+        "signal": "SELL",
+        "confidence_pct": 57.6,
+        "gated": false,
+        "change_pct": 2.46,
+        "correct": false
+      },
+      {
+        "weekday": "Thursday",
+        "date": "2026-11-26",
+        "signal": "HOLD",
+        "confidence_pct": 61,
+        "gated": false,
+        "change_pct": -0.04,
+        "correct": true
+      },
+      {
+        "weekday": "Friday",
+        "date": "2026-11-27",
+        "signal": "HOLD",
+        "confidence_pct": 67.7,
+        "gated": false,
+        "change_pct": -0.77,
+        "correct": true
+      },
+      {
+        "weekday": "Saturday",
+        "date": "2026-11-28",
+        "signal": "HOLD",
+        "confidence_pct": 66.7,
+        "gated": false,
+        "change_pct": -1.46,
+        "correct": false
+      },
+      {
+        "weekday": "Sunday",
+        "date": "2026-11-29",
+        "signal": "HOLD",
+        "confidence_pct": 54.7,
+        "gated": false,
+        "change_pct": 1.25,
+        "correct": false
+      }
+    ]
+  },
+  "alltime": {
+    "resolved": 112,
+    "hits": 43,
+    "misses": 69,
+    "accuracy_pct": 38.4
+  },
+  "portfolio": {
+    "value_usd": 11014.61,
+    "return_pct": 10.15,
+    "hold_return_pct": -8.44,
+    "vs_hold_pct": 18.59,
+    "fees_paid_usd": 163.2,
+    "trades": 10,
+    "position": "cash"
+  },
+  "narrative": {
+    "intro": [
+      "Welcome to the QuantAura Signals weekly recap for week 49, covering the period from 2026-11-24 to 2026-11-29.",
+      "The model delivered a difficult week, getting just 2 of 6 resolved calls right for a 33.3 percent accuracy rate.",
+      "It finished this six day evaluation window holding an active miss streak of 2."
+    ],
+    "days": [
+      "On Tuesday, the model issued a hold signal at 60.5 percent confidence but graded incorrect when price fell 1.56 percent.",
+      "Thursday and Friday provided the only correct calls of the week, both on hold signals with 61 and 67.7 percent confidence as price moved minus 0.04 percent and minus 0.77 percent.",
+      "Saturday brought an incorrect hold call at 66.7 percent confidence while price fell 1.46 percent.",
+      "On Sunday, a final hold call at 54.7 percent confidence failed as price rose 1.25 percent."
+    ],
+    "spotlight": [
+      "The single sell call of the week arrived on Wednesday, 2026-11-25, and served as the notable miss.",
+      "The model posted a sell signal at 57.6 percent confidence with gated set to false.",
+      "Instead of falling, market price climbed 2.46 percent, grading the prediction as an explicit miss."
+    ],
+    "trend": [
+      "Price action over the week shifted continuously across 24 hour horizons, bounded between daily drops of minus 1.56 percent and daily gains of 2.46 percent.",
+      "The model met this environment by issuing five hold calls and one sell call, keeping positions largely unchanged."
+    ],
+    "portfolio": [
+      "The paper portfolio started at 10000.0 dollars over 112 days and currently holds a total value of 11014.61 dollars.",
+      "That represents a 10.15 percent return after completing 10 trades and deducting 163.2 dollars in total fees at 0.15 percent per side.",
+      "A standard buy and hold strategy reached 9155.74 dollars for a return of minus 8.44 percent, leaving the portfolio 18.59 percent ahead of hold with an active position in cash."
+    ],
+    "record": [
+      "The overall record shows 43 hits and 69 misses out of 112 all time resolved calls, reaching an all time accuracy of 38.4 percent.",
+      "Looking at recent performance, 25 resolved calls over the last 30 days yielded a 40.0 percent accuracy rate.",
+      "By signal type, hold performance sits at 61.4 percent accuracy over 44 calls, buy performance is 30.0 percent over 20 calls, and sell performance is 20.8 percent over 48 calls."
+    ]
+  },
+  "research": {
+    "title": "High accuracy still is not a trading edge",
+    "bullets": [
+      "Classification ≠ profit",
+      "Fees and slippage bite",
+      "That is why we publish"
+    ],
+    "paragraphs": [
+      "Our own published measurements show something most channels hide. A model can score well on classification metrics and still not be profitable to trade after fees.",
+      "That finding is the reason this scoreboard exists in public.",
+      "So the paper portfolio sits next to the accuracy in these recaps, and the two numbers are allowed to disagree in front of you."
+    ]
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=q1Qc59oIJXs"
+}
