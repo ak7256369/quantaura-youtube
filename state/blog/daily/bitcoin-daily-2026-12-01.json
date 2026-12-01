@@ -1,0 +1,73 @@
+{
+  "slug": "bitcoin-daily-2026-12-01",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 49,
+  "title": "Bitcoin AI Call — 2026-12-01: BUY at 57% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-01: BUY at 57% confidence. BTC trading at $60,662. All-time record: 39% over 113 public calls.",
+  "published_at": "2026-12-01T08:26:43+00:00",
+  "updated_at": "2026-12-01T08:26:43+00:00",
+  "date_range": "2026-12-01",
+  "signal": "BUY",
+  "signal_raw": "BUY",
+  "confidence_pct": 56.7,
+  "gated": false,
+  "change_pct": 1.85,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "HOLD",
+    "transformer": "BUY",
+    "kan": "BUY"
+  },
+  "weights": {
+    "kan": 0.3697,
+    "lstm": 0.1676,
+    "transformer": 0.2155,
+    "xgboost": 0.2471
+  },
+  "fear_greed": {
+    "value": 12,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "The model system output a buy signal today despite an even split among its four constituent algorithms.",
+      "The overall model registered a buy signal with 56.7 percent confidence, passing the required 55.0 percent threshold.",
+      "Bitcoin trades at 60,662 dollars following a 24-hour increase of 1.85 percent."
+    ],
+    "days": [
+      "The transformer and the K A N registered buy votes, whereas the L S T M and the gradient boosted model both called for a hold.",
+      "Behind the signal, the model assigned 40.5 percent probability to hold and 2.8 percent to sell.",
+      "These model outputs emerge while seven-day returns stand at 1.12 percent and market sentiment shows a fear and greed reading of 12, labeled extreme fear."
+    ],
+    "trend": [
+      "The model's last resolved call from November 30 was a correct hold signal after Bitcoin shifted by 0.65 percent.",
+      "The system currently holds a record of 44 hits and 69 misses out of 113 total resolved calls.",
+      "This results in a lifetime model accuracy of 38.9 percent, with recent performance showing a 30-day accuracy of 44.0 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 113,
+    "hits": 44,
+    "misses": 69,
+    "accuracy_pct": 38.9
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=0hu-WWvBL98"
+}

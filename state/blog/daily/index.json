@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T02:32:58+00:00",
+  "updated_at": "2026-12-01T08:26:43+00:00",
   "posts": [
+    {
+      "slug": "bitcoin-daily-2026-12-01",
+      "post_type": "daily",
+      "title": "Bitcoin AI Call — 2026-12-01: BUY at 57% Confidence",
+      "meta_description": "Bitcoin AI model call for 2026-12-01: BUY at 57% confidence. BTC trading at $60,662. All-time record: 39% over 113 public calls.",
+      "published_at": "2026-12-01T08:26:43+00:00",
+      "updated_at": "2026-12-01T08:26:43+00:00",
+      "iso_year": 2026,
+      "iso_week": 49,
+      "week_resolved": 1,
+      "week_hits": 0,
+      "week_accuracy_pct": null
+    },
     {
       "slug": "bitcoin-daily-2026-11-30",
       "post_type": "daily",
