@@ -1,0 +1,73 @@
+{
+  "slug": "bitcoin-daily-2026-12-04",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 49,
+  "title": "Bitcoin AI Call — 2026-12-04: SELL at 97% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-04: SELL at 97% confidence. BTC trading at $51,486. All-time record: 38% over 115 public calls.",
+  "published_at": "2026-12-04T10:38:23+00:00",
+  "updated_at": "2026-12-04T10:38:23+00:00",
+  "date_range": "2026-12-04",
+  "signal": "SELL",
+  "signal_raw": "SELL",
+  "confidence_pct": 96.7,
+  "gated": false,
+  "change_pct": -2.73,
+  "per_model": {
+    "lstm": "SELL",
+    "xgboost": "SELL",
+    "transformer": "SELL",
+    "kan": "SELL"
+  },
+  "weights": {
+    "kan": 0.2881,
+    "lstm": 0.1712,
+    "transformer": 0.21,
+    "xgboost": 0.3307
+  },
+  "fear_greed": {
+    "value": 6,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "All four sub-models reached complete agreement today with a 96.7 percent sell call.",
+      "The primary model issued a sell signal for Bitcoin over the next 24 hours.",
+      "The asset trades at 51,486 dollars following a 24-hour decline of 2.73 percent."
+    ],
+    "days": [
+      "Each sub-model, including the L S T M, the gradient boosted model, the transformer, and the K A N, voted to sell.",
+      "The probability split came out to 96.7 percent sell, 2.4 percent hold, and 1 percent buy.",
+      "Concurrent market data shows a 7-day drop of 16.5 percent alongside an extreme fear value of 6."
+    ],
+    "trend": [
+      "The model missed its last graded call from December 2 when a hold signal met an 11.46 percent price drop.",
+      "That result extends the current losing streak to 2 calls.",
+      "Overall model accuracy is 38.3 percent across 115 resolved calls."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 115,
+    "hits": 44,
+    "misses": 71,
+    "accuracy_pct": 38.3
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=Gkzd6ssor_8"
+}
