@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-05T02:46:42+00:00",
+  "updated_at": "2026-12-05T23:53:56+00:00",
   "total_calls": 118,
-  "resolved_calls": 116,
-  "pending_calls": 2,
-  "hits": 45,
+  "resolved_calls": 117,
+  "pending_calls": 1,
+  "hits": 46,
   "misses": 71,
-  "accuracy_pct": 38.8,
-  "accuracy_30d_pct": 41.7,
-  "resolved_30d": 24,
+  "accuracy_pct": 39.3,
+  "accuracy_30d_pct": 44.0,
+  "resolved_30d": 25,
   "streak": {
     "kind": "hit",
-    "length": 1
+    "length": 2
   },
   "by_signal": {
     "BUY": {
@@ -22,26 +22,26 @@
       "accuracy_pct": 60.9
     },
     "SELL": {
-      "n": 49,
-      "accuracy_pct": 22.4
+      "n": 50,
+      "accuracy_pct": 24.0
     }
   },
   "last_resolved": {
-    "date": "2026-12-03",
-    "made_at": "2026-12-03T19:22:40+00:00",
-    "made_at_ms": 1796325760000,
+    "date": "2026-12-04",
+    "made_at": "2026-12-04T10:31:46+00:00",
+    "made_at_ms": 1796380306000,
     "symbol": "BTCUSDT",
     "signal": "SELL",
     "signal_raw": "SELL",
     "gated": false,
-    "confidence": 95.7,
-    "price": 51436.86,
+    "confidence": 96.7,
+    "price": 51485.96,
     "horizon_hours": 24,
     "flat_band_pct": 1.0,
     "resolved": true,
-    "resolved_at": "2026-12-05T00:43:29+00:00",
-    "price_then": 49347.26,
-    "change_pct": -4.06,
+    "resolved_at": "2026-12-05T23:53:56+00:00",
+    "price_then": 42642.06,
+    "change_pct": -17.18,
     "correct": true
   },
   "flat_band_pct": 1.0,
@@ -54,9 +54,9 @@
     "days": 118,
     "value_usd": 9311.57,
     "return_pct": -6.88,
-    "hold_value_usd": 6754.24,
-    "hold_return_pct": -32.46,
-    "vs_hold_pct": 25.57,
+    "hold_value_usd": 6646.79,
+    "hold_return_pct": -33.53,
+    "vs_hold_pct": 26.65,
     "fees_paid_usd": 193.71,
     "trades": 12,
     "position": "cash",
@@ -883,8 +883,8 @@
       {
         "date": "2026-12-05",
         "value": 9311.57,
-        "hold": 6754.24,
-        "price": 43715.78,
+        "hold": 6646.79,
+        "price": 43020.28,
         "signal": "SELL"
       }
     ]

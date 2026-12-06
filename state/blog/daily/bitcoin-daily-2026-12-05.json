@@ -1,0 +1,73 @@
+{
+  "slug": "bitcoin-daily-2026-12-05",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 49,
+  "title": "Bitcoin AI Call — 2026-12-05: SELL at 97% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-05: SELL at 97% confidence. BTC trading at $43,020. All-time record: 39% over 117 public calls.",
+  "published_at": "2026-12-06T00:01:12+00:00",
+  "updated_at": "2026-12-06T00:01:12+00:00",
+  "date_range": "2026-12-05",
+  "signal": "SELL",
+  "signal_raw": "SELL",
+  "confidence_pct": 97.3,
+  "gated": false,
+  "change_pct": -5.45,
+  "per_model": {
+    "lstm": "SELL",
+    "xgboost": "SELL",
+    "transformer": "SELL",
+    "kan": "SELL"
+  },
+  "weights": {
+    "kan": 0.3068,
+    "lstm": 0.1667,
+    "transformer": 0.2045,
+    "xgboost": 0.322
+  },
+  "fear_greed": {
+    "value": 9,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "All four separate machine learning architectures voted in complete alignment to issue a sell signal this morning.",
+      "The system logged a sell call with 97.3 percent confidence over a 24 hour forecast horizon.",
+      "Bitcoin currently trades at 43,020 dollars after recording a 5.45 percent decline over the last day."
+    ],
+    "days": [
+      "The L S T M, the gradient boosted model, the transformer, and the K A N all favored selling, leaving the buy probability at just 0.9 percent and hold at 1.8 percent.",
+      "The model evaluated these inputs against a seven day price drop of 27.38 percent.",
+      "Additionally, market sentiment reflects an extreme fear score of 9."
+    ],
+    "trend": [
+      "On the last resolved call from December 4, 2026, the system successfully called a sell as price dropped 17.18 percent, extending its streak to 2 hits.",
+      "Across 117 resolved calls, the model has recorded 46 hits and 71 misses.",
+      "That leaves the cumulative historical accuracy rate at 39.3 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 117,
+    "hits": 46,
+    "misses": 71,
+    "accuracy_pct": 39.3
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=gbusv7Fnms0"
+}
