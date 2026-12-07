@@ -1,0 +1,141 @@
+{
+  "slug": "bitcoin-model-week-2026-50",
+  "iso_year": 2026,
+  "iso_week": 50,
+  "title": "Bitcoin AI Model Review — Week 50: 3 of 6 Calls Correct",
+  "meta_description": "Week 50 graded: 3 of 6 Bitcoin calls correct (50%). All-time: 39.0% over 118 public calls. Paper portfolio -6.9% vs holding.",
+  "published_at": "2026-12-07T01:58:05+00:00",
+  "updated_at": "2026-12-07T01:58:05+00:00",
+  "date_range": "2026-11-30 to 2026-12-05",
+  "week": {
+    "resolved": 6,
+    "hits": 3,
+    "misses": 3,
+    "accuracy_pct": 50.0,
+    "days": [
+      {
+        "weekday": "Monday",
+        "date": "2026-11-30",
+        "signal": "HOLD",
+        "confidence_pct": 79.5,
+        "gated": false,
+        "change_pct": 0.65,
+        "correct": true
+      },
+      {
+        "weekday": "Tuesday",
+        "date": "2026-12-01",
+        "signal": "BUY",
+        "confidence_pct": 56.7,
+        "gated": false,
+        "change_pct": -0.66,
+        "correct": false
+      },
+      {
+        "weekday": "Wednesday",
+        "date": "2026-12-02",
+        "signal": "HOLD",
+        "confidence_pct": 65.3,
+        "gated": false,
+        "change_pct": -11.46,
+        "correct": false
+      },
+      {
+        "weekday": "Thursday",
+        "date": "2026-12-03",
+        "signal": "SELL",
+        "confidence_pct": 95.7,
+        "gated": false,
+        "change_pct": -4.06,
+        "correct": true
+      },
+      {
+        "weekday": "Friday",
+        "date": "2026-12-04",
+        "signal": "SELL",
+        "confidence_pct": 96.7,
+        "gated": false,
+        "change_pct": -17.18,
+        "correct": true
+      },
+      {
+        "weekday": "Saturday",
+        "date": "2026-12-05",
+        "signal": "SELL",
+        "confidence_pct": 97.3,
+        "gated": false,
+        "change_pct": 8.03,
+        "correct": false
+      }
+    ]
+  },
+  "alltime": {
+    "resolved": 118,
+    "hits": 46,
+    "misses": 72,
+    "accuracy_pct": 39.0
+  },
+  "portfolio": {
+    "value_usd": 9311.57,
+    "return_pct": -6.88,
+    "hold_return_pct": -33.53,
+    "vs_hold_pct": 26.65,
+    "fees_paid_usd": 193.71,
+    "trades": 12,
+    "position": "cash"
+  },
+  "narrative": {
+    "intro": [
+      "Welcome to the QuantAura Signals weekly recap covering 2026-11-30 to 2026-12-05.",
+      "The model logged 3 hits out of 6 resolved calls this week.",
+      "That places weekly accuracy at exactly 50.0 percent, resulting in a coin flip performance."
+    ],
+    "days": [
+      "On Monday the model issued a HOLD signal with 79.5 percent confidence as price rose 0.65 percent for a correct call.",
+      "On Tuesday it called a BUY at 56.7 percent confidence, but price moved minus 0.66 percent for a miss.",
+      "Moving to Thursday, a SELL signal with 95.7 percent confidence was correct when price dropped 4.06 percent.",
+      "On Friday the model issued another SELL signal with 96.7 percent confidence, correctly catching a drop of 17.18 percent.",
+      "On Saturday it maintained a SELL call with 97.3 percent confidence, but was wrong when price increased 8.03 percent."
+    ],
+    "spotlight": [
+      "The notable call of the week occurred on Wednesday, 2026-12-02.",
+      "The model recommended a HOLD signal with 65.3 percent confidence.",
+      "Instead, the market suffered a sharp movement of minus 11.46 percent.",
+      "The call graded as a clear miss because the model completely failed to stay aligned with the sharp drop."
+    ],
+    "trend": [
+      "All signals were generated for a 24 horizon hours window using a flat band threshold of 1.0 percent.",
+      "The week ended on an active miss streak length of 1."
+    ],
+    "portfolio": [
+      "The paper portfolio starting at 10000.0 dollars is currently valued at 9311.57 dollars, reflecting a return of minus 6.88 percent across 12 trades.",
+      "A simple buy and hold strategy yielded a lower value of 6646.79 dollars, representing a negative return of 33.53 percent.",
+      "That gives the model an outperformance versus hold of 26.65 percent, after deducting 193.71 dollars in total fees based on 0.15 percent per side.",
+      "The model currently sits in a cash position."
+    ],
+    "record": [
+      "Across 118 all-time resolved calls, the model holds 46 hits and 72 misses, resulting in an all-time accuracy of 39.0 percent.",
+      "Over the last 26 resolved calls in the 30-day window, accuracy sits slightly higher at 42.3 percent.",
+      "Breakdown by signal shows 28.6 percent accuracy across 21 BUY calls, 60.9 percent across 46 HOLD calls, and 23.5 percent across 51 SELL calls.",
+      "With a total sample size of 118 calls, the overall historical performance remains poor and requires far more data to establish long-term reliability."
+    ]
+  },
+  "research": {
+    "title": "Why the model sometimes refuses to call a direction",
+    "bullets": [
+      "Confidence gate",
+      "Low conviction becomes HOLD",
+      "Silence over guessing"
+    ],
+    "paragraphs": [
+      "When the ensemble's confidence falls below its threshold, a gate downgrades the call to hold.",
+      "A forced guess would look decisive and grade like a coin flip. The gate would rather say nothing.",
+      "That makes hold the most common call here, and it is meant to be. A model with a strong opinion every single day is telling you about itself rather than about the market."
+    ]
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=MkcGHTptkTw"
+}
