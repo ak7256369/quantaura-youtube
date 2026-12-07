@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T01:46:16+00:00",
-  "total_calls": 118,
+  "updated_at": "2026-12-07T02:17:44+00:00",
+  "total_calls": 119,
   "resolved_calls": 118,
-  "pending_calls": 0,
+  "pending_calls": 1,
   "hits": 46,
   "misses": 72,
   "accuracy_pct": 39.0,
@@ -51,12 +51,12 @@
     "fee_pct_per_side": 0.15,
     "policy": "BUY = fully long, SELL = fully in cash, HOLD = unchanged",
     "since": "2026-08-05",
-    "days": 118,
+    "days": 119,
     "value_usd": 9311.57,
     "return_pct": -6.88,
-    "hold_value_usd": 6646.79,
-    "hold_return_pct": -33.53,
-    "vs_hold_pct": 26.65,
+    "hold_value_usd": 7241.06,
+    "hold_return_pct": -27.59,
+    "vs_hold_pct": 20.71,
     "fees_paid_usd": 193.71,
     "trades": 12,
     "position": "cash",
@@ -885,6 +885,13 @@
         "value": 9311.57,
         "hold": 6646.79,
         "price": 43020.28,
+        "signal": "SELL"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 9311.57,
+        "hold": 7241.06,
+        "price": 46866.63,
         "signal": "SELL"
       }
     ]
