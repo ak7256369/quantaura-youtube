@@ -1,0 +1,71 @@
+{
+  "slug": "bitcoin-daily-2026-12-08",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 50,
+  "title": "Bitcoin AI Call — 2026-12-08: SELL at 66% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-08: SELL at 66% confidence. BTC trading at $47,561. All-time record: 39% over 119 public calls.",
+  "published_at": "2026-12-08T06:04:21+00:00",
+  "updated_at": "2026-12-08T06:04:21+00:00",
+  "date_range": "2026-12-08",
+  "signal": "SELL",
+  "signal_raw": "SELL",
+  "confidence_pct": 66.1,
+  "gated": false,
+  "change_pct": -1.16,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "SELL",
+    "transformer": "SELL",
+    "kan": "SELL"
+  },
+  "weights": {
+    "kan": 0.2175,
+    "lstm": 0.4237,
+    "transformer": 0.0961,
+    "xgboost": 0.2627
+  },
+  "fear_greed": {
+    "value": 7,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "Three sub-models voted to sell Bitcoin this morning, while the L S T M stood alone with a hold vote.",
+      "The overarching model issued a sell signal today with 66.1 percent confidence for a 24-hour forecast horizon.",
+      "Bitcoin trades at 47,561 dollars, down 1.16 percent over the past 24 hours."
+    ],
+    "days": [
+      "The gradient boosted model, the transformer, and the K A N all pushed the sell vote, leaving buy with only 1.5 percent of the total probability split.",
+      "The model processed these inputs while market sentiment registered a fear and greed index of 7 in Extreme Fear and a 7-day price drop of 21.64 percent."
+    ],
+    "trend": [
+      "The model is on a 2-call missing streak after the December 7th sell call failed when price rose 0.74 percent.",
+      "Across 119 total resolved calls, the scoreboard shows 46 hits and 73 misses, bringing cumulative accuracy to 38.7 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 119,
+    "hits": 46,
+    "misses": 73,
+    "accuracy_pct": 38.7
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=NgWuFanPNzc"
+}
