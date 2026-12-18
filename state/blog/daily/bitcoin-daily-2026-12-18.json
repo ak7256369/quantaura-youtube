@@ -1,0 +1,72 @@
+{
+  "slug": "bitcoin-daily-2026-12-18",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 51,
+  "title": "Bitcoin AI Call — 2026-12-18: HOLD at 70% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-18: HOLD at 70% confidence. BTC trading at $45,287. All-time record: 38% over 128 public calls.",
+  "published_at": "2026-12-18T00:24:46+00:00",
+  "updated_at": "2026-12-18T00:24:46+00:00",
+  "date_range": "2026-12-18",
+  "signal": "HOLD",
+  "signal_raw": "HOLD",
+  "confidence_pct": 70.2,
+  "gated": false,
+  "change_pct": 2.06,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "HOLD",
+    "transformer": "HOLD",
+    "kan": "HOLD"
+  },
+  "weights": {
+    "kan": 0.3768,
+    "lstm": 0.257,
+    "transformer": 0.2219,
+    "xgboost": 0.1442
+  },
+  "fear_greed": {
+    "value": 8,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "All four models voted HOLD and the model kept a 70.2 percent confidence.",
+      "The model outputs HOLD with a confidence of 70.2 percent.",
+      "Bitcoin is priced at 45,287 dollars and has risen 2.06 percent over the past day."
+    ],
+    "days": [
+      "Each model—L S T M, the gradient boosted model, the transformer, and the K A N—voted HOLD.",
+      "The probability split is Buy 8.6 percent, Hold 70.2 percent, Sell 21.2 percent, and fear‑greed stands at Extreme Fear with a value of 8.",
+      "The seven‑day move is down 4.16 percent."
+    ],
+    "trend": [
+      "The last resolved SELL call on Dec 16 was incorrect, ending a miss streak of one.",
+      "To date the model has 48 hits and 80 misses out of 128 resolved calls, a 37.5 percent accuracy."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 128,
+    "hits": 48,
+    "misses": 80,
+    "accuracy_pct": 37.5
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=3ZGm6YZ0h-E"
+}
