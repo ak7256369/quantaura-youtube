@@ -1,0 +1,72 @@
+{
+  "slug": "bitcoin-daily-2026-12-19",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 51,
+  "title": "Bitcoin AI Call — 2026-12-19: HOLD at 75% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-19: HOLD at 75% confidence. BTC trading at $45,862. All-time record: 37% over 130 public calls.",
+  "published_at": "2026-12-19T00:23:58+00:00",
+  "updated_at": "2026-12-19T00:23:58+00:00",
+  "date_range": "2026-12-19",
+  "signal": "HOLD",
+  "signal_raw": "HOLD",
+  "confidence_pct": 74.6,
+  "gated": false,
+  "change_pct": 1.3,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "HOLD",
+    "transformer": "HOLD",
+    "kan": "HOLD"
+  },
+  "weights": {
+    "kan": 0.3768,
+    "lstm": 0.257,
+    "transformer": 0.2219,
+    "xgboost": 0.1442
+  },
+  "fear_greed": {
+    "value": 12,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "All four models voted HOLD, extending a three‑call losing streak.",
+      "The model output a HOLD signal with 74.6 percent confidence.",
+      "Bitcoin is priced at 45,862 dollars and rose 1.3 percent over the past 24 hours."
+    ],
+    "days": [
+      "The probability split reads 18.6 percent buy, 74.6 percent hold, and 6.8 percent sell.",
+      "All four sub‑models – the L S T M, the gradient boosted model, the transformer, and the K A N – voted HOLD.",
+      "Fear‑greed sits at 12, labeled extreme fear, and the 7‑day move is minus 3.39 percent."
+    ],
+    "trend": [
+      "The last resolved call on Dec 18 was a HOLD that moved 1.2 percent and was marked incorrect.",
+      "The scoreboard shows 48 hits and 82 misses, a 36.9 percent accuracy over 130 resolved calls."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 130,
+    "hits": 48,
+    "misses": 82,
+    "accuracy_pct": 36.9
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=V5C65yLQhmY"
+}
