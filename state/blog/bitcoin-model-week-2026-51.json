@@ -3,10 +3,10 @@
   "iso_year": 2026,
   "iso_week": 51,
   "title": "Bitcoin AI Model Review — Week 51: 1 of 6 Calls Correct",
-  "meta_description": "Week 51 graded: 1 of 6 Bitcoin calls correct (17%). All-time: 37.6% over 125 public calls. Paper portfolio -6.9% vs holding.",
+  "meta_description": "Week 51 graded: 1 of 6 Bitcoin calls correct (17%). All-time: 36.6% over 131 public calls. Paper portfolio -7.0% vs holding.",
   "published_at": "2026-12-14T09:08:27+00:00",
-  "updated_at": "2026-12-14T09:08:27+00:00",
-  "date_range": "2026-12-08 to 2026-12-13",
+  "updated_at": "2026-12-20T23:20:12+00:00",
+  "date_range": "2026-12-14 to 2026-12-19",
   "week": {
     "resolved": 6,
     "hits": 1,
@@ -14,111 +14,108 @@
     "accuracy_pct": 16.7,
     "days": [
       {
-        "weekday": "Tuesday",
-        "date": "2026-12-08",
-        "signal": "SELL",
-        "confidence_pct": 66.1,
+        "weekday": "Monday",
+        "date": "2026-12-14",
+        "signal": "HOLD",
+        "confidence_pct": 72,
         "gated": false,
-        "change_pct": -0.05,
+        "change_pct": -6.68,
         "correct": false
       },
       {
-        "weekday": "Wednesday",
-        "date": "2026-12-09",
+        "weekday": "Tuesday",
+        "date": "2026-12-15",
         "signal": "SELL",
-        "confidence_pct": 61.9,
+        "confidence_pct": 77,
         "gated": false,
-        "change_pct": 4.23,
+        "change_pct": -4.44,
+        "correct": true
+      },
+      {
+        "weekday": "Wednesday",
+        "date": "2026-12-16",
+        "signal": "SELL",
+        "confidence_pct": 77.9,
+        "gated": false,
+        "change_pct": 1.45,
         "correct": false
       },
       {
         "weekday": "Thursday",
-        "date": "2026-12-10",
-        "signal": "HOLD",
-        "confidence_pct": 63.4,
+        "date": "2026-12-17",
+        "signal": "SELL",
+        "confidence_pct": 79.7,
         "gated": false,
-        "change_pct": -3.33,
+        "change_pct": 0.04,
         "correct": false
       },
       {
         "weekday": "Friday",
-        "date": "2026-12-11",
-        "signal": "SELL",
-        "confidence_pct": 69,
+        "date": "2026-12-18",
+        "signal": "HOLD",
+        "confidence_pct": 70.2,
         "gated": false,
-        "change_pct": 2.33,
+        "change_pct": 1.2,
         "correct": false
       },
       {
         "weekday": "Saturday",
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "signal": "HOLD",
-        "confidence_pct": 73.8,
+        "confidence_pct": 74.6,
         "gated": false,
-        "change_pct": 0.96,
-        "correct": true
-      },
-      {
-        "weekday": "Sunday",
-        "date": "2026-12-13",
-        "signal": "HOLD",
-        "confidence_pct": 65.1,
-        "gated": false,
-        "change_pct": -2.44,
+        "change_pct": 2.37,
         "correct": false
       }
     ]
   },
   "alltime": {
-    "resolved": 125,
-    "hits": 47,
-    "misses": 78,
-    "accuracy_pct": 37.6
+    "resolved": 131,
+    "hits": 48,
+    "misses": 83,
+    "accuracy_pct": 36.6
   },
   "portfolio": {
-    "value_usd": 9311.57,
-    "return_pct": -6.88,
-    "hold_return_pct": -26.96,
-    "vs_hold_pct": 20.08,
-    "fees_paid_usd": 193.71,
-    "trades": 12,
-    "position": "cash"
+    "value_usd": 9297.6,
+    "return_pct": -7.02,
+    "hold_return_pct": -27.91,
+    "vs_hold_pct": 20.89,
+    "fees_paid_usd": 207.68,
+    "trades": 13,
+    "position": "BTC"
   },
   "narrative": {
     "intro": [
-      "Welcome to QuantAura Signals covering the week from 2026-12-08 to 2026-12-13.",
-      "The model recorded 1 hit out of 6 resolved calls, finishing on a miss streak length of 1.",
-      "That outcome reflects a weekly accuracy of 16.7 percent."
+      "Welcome to the QuantAura Signals weekly recap for December 14 to December 19, 2026.",
+      "Across six resolved calls this week, the model managed only one hit against five misses, ending with an accuracy of 16.7 percent.",
+      "The closing stretch delivered a four day miss streak that erased any early momentum."
     ],
     "days": [
-      "The model opened on Tuesday with an incorrect sell signal at 66.1 percent confidence as price moved negative 0.05 percent.",
-      "On Thursday the model issued an incorrect hold signal at 63.4 percent confidence while price changed negative 3.33 percent.",
-      "Friday brought another incorrect sell call at 69 percent confidence while market price rose 2.33 percent.",
-      "Saturday delivered the single hit of the week when a hold call at 73.8 percent confidence coincided with a 0.96 percent change.",
-      "The week ended on Sunday with an incorrect hold signal at 65.1 percent confidence as price moved negative 2.44 percent."
+      "On Tuesday, the system scored its sole victory when a sell call with 77 percent confidence matched a drop of 4.44 percent.",
+      "The model stayed on sell for the next two sessions, but Wednesday rose 1.45 percent against 77.9 percent confidence, while Thursday crawled up 0.04 percent against 79.7 percent confidence.",
+      "Heading into the weekend, the stance shifted toward caution with two consecutive hold signals.",
+      "Friday gained 1.2 percent with 70.2 percent confidence, breaching the flat threshold.",
+      "Saturday followed with a rise of 2.37 percent under 74.6 percent confidence, marking another failed call."
     ],
     "spotlight": [
-      "The notable call of the week occurred on Wednesday, 2026-12-09, when the model posted a sell signal.",
-      "That signal registered 61.9 percent confidence over a 24 hour horizon.",
-      "However, market price surged 4.23 percent during that evaluation window.",
-      "The call was wrong and graded as a miss on the largest upward move of the week."
+      "The most severe breakdown of the week arrived on Monday.",
+      "The model issued a hold signal with 72 percent confidence, anticipating quiet price action within the flat band.",
+      "Instead, Bitcoin collapsed by 6.68 percent during the twenty four hour evaluation horizon.",
+      "That massive decline resulted in a definitive miss that showed how badly the model misread volatility."
     ],
     "trend": [
-      "Price action showed notable volatility with frequent directional shifts across consecutive trading days.",
-      "The model issued sell signals during price advances and hold signals during market declines.",
-      "This inverse alignment between predicted actions and market movements degraded overall accuracy."
+      "Market trajectory divided neatly into a steep two day slide followed by four straight sessions of modest upward rebound.",
+      "The algorithm was completely inverted throughout, holding through the plunge, selling after the bottom, and staying neutral while prices steadily recovered."
     ],
     "portfolio": [
-      "The paper portfolio began at 10000.0 dollars and stands at 9311.57 dollars after 126 days and 12 trades.",
-      "That performance represents a return of negative 6.88 percent with 193.71 dollars paid in fees at 0.15 percent per side.",
-      "In comparison, buy and hold value fell to 7304.05 dollars for a hold return of negative 26.96 percent.",
-      "Despite net losses, the model strategy leads buy and hold by 20.08 percent while sitting in cash."
+      "Across 132 days of live tracking and 13 completed trades, the paper portfolio started with 10000.0 dollars is now worth 9297.6 dollars, a return of negative 7.02 percent after 207.68 dollars in trading fees.",
+      "Simply holding Bitcoin over that same timeframe resulted in a portfolio value of 7208.82 dollars, representing a loss of 27.91 percent.",
+      "That leaves the systematic model ahead of buy and hold by 20.89 percent, with capital currently stationed entirely in Bitcoin."
     ],
     "record": [
-      "The all-time record now stands at 47 hits and 78 misses across 125 resolved calls.",
-      "That yields an overall all-time accuracy of 37.6 percent across the full history.",
-      "Across 29 resolved calls in the recent sample, accuracy stands at 34.5 percent.",
-      "With 125 total resolved signals evaluated, performance remains well below a coin flip."
+      "The lifetime tally now sits at 48 correct predictions out of 131 resolved calls, yielding an all-time accuracy rate of 36.6 percent.",
+      "Recent performance has softened further, with the trailing thirty day window producing an accuracy of 28.6 percent across 28 resolved calls.",
+      "This week's lone win fell well below those baselines, reminding us that short intervals fluctuate wildly and our overall sample size remains relatively small."
     ]
   },
   "research": {
@@ -138,5 +135,5 @@
     "horizon_hours": 24,
     "flat_band_pct": 1.0
   },
-  "video_url": "https://www.youtube.com/watch?v=h9on6wzFy8I"
+  "video_url": "https://www.youtube.com/watch?v=dfl2WV8ZTCg"
 }
