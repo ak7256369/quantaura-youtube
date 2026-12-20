@@ -1,0 +1,73 @@
+{
+  "slug": "bitcoin-daily-2026-12-20",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 51,
+  "title": "Bitcoin AI Call — 2026-12-20: BUY at 60% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-20: BUY at 60% confidence. BTC trading at $46,658. All-time record: 37% over 131 public calls.",
+  "published_at": "2026-12-20T21:18:35+00:00",
+  "updated_at": "2026-12-20T21:18:35+00:00",
+  "date_range": "2026-12-20",
+  "signal": "BUY",
+  "signal_raw": "BUY",
+  "confidence_pct": 59.5,
+  "gated": false,
+  "change_pct": -1.18,
+  "per_model": {
+    "lstm": "BUY",
+    "xgboost": "HOLD",
+    "transformer": "HOLD",
+    "kan": "BUY"
+  },
+  "weights": {
+    "kan": 0.3367,
+    "lstm": 0.2939,
+    "transformer": 0.1812,
+    "xgboost": 0.1881
+  },
+  "fear_greed": {
+    "value": 13,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "The model ensemble is on a four call losing streak, but today it flipped to a buy.",
+      "The system issued a buy call with 59.5 percent confidence for the next 24 hours.",
+      "Bitcoin is trading at 46,658 dollars after dropping 1.18 percent over the past day.",
+      "Because confidence cleared the 55.0 percent threshold, the call was not gated."
+    ],
+    "days": [
+      "The vote split down the middle, with the L S T M and the K A N voting to buy, while the gradient boosted model and the transformer voted to hold.",
+      "The probability breakdown came in at 59.5 percent buy, 39 percent hold, and 1.5 percent sell.",
+      "The model generated this call alongside a 7-day decline of 2.48 percent and a market sentiment reading of 13 in extreme fear."
+    ],
+    "trend": [
+      "Yesterday the model missed on a hold call after Bitcoin moved 2.37 percent.",
+      "Across 131 resolved calls, the system has logged 48 hits and 83 misses for an accuracy of 36.6 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 131,
+    "hits": 48,
+    "misses": 83,
+    "accuracy_pct": 36.6
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=JweAX5GVdlc"
+}
