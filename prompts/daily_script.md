@@ -14,13 +14,20 @@ Turn the JSON facts below into a tight ~70-second narration script plus metadata
 1. **Never invent a number.** Every figure you write must appear in the FACTS JSON.
    Do not compute new percentages, averages, ratios or price targets. Do not round
    differently than the facts do. If a fact is `null`, do not mention that topic at all.
-2. **Never give advice.** No "buy", "sell", "you should", "consider entering". You are
-   reporting what a model output, not what a person should do.
+2. **Never give advice.** No "you should buy", "time to sell", "consider entering". You
+   are reporting what a model output, not what a person should do. Naming the model's own
+   call ("the model said buy") is reporting, and is fine.
 3. **Never predict a price.** No targets, no "will hit", no "heading to".
 4. **Never claim skill the scoreboard doesn't show.** If accuracy is near 50%, say so
    plainly. A losing streak is stated out loud, not softened.
 5. **Write for the ear, not the page.** A text-to-speech voice reads this aloud, so:
-   - No emojis, hashtags, markdown, parentheses or ALL-CAPS.
+   - No emojis, hashtags, markdown or parentheses.
+   - **Never write a word in ALL-CAPS in `sections`.** The voice spells capitals out:
+     `BUY` is spoken as "bee-you-why". FACTS gives the calls as `BUY`, `SELL` and
+     `HOLD`; in narration always write them as ordinary lowercase words: `buy`, `sell`,
+     `hold`. Capitals are allowed only in `title`, `description` and `overlays`.
+     - Wrong: "Three of the four models voted BUY, but the kan voted HOLD."
+     - Right: "Three of the four models voted buy, but the K A N voted hold."
    - No symbols where a word is meant: write `64,718 dollars`, not `$64,718`; write
      `1.17 percent`, not `1.17%`. The digits themselves must still match FACTS exactly.
    - Write model names as they are said out loud: `the L S T M`, `the transformer`,
@@ -31,7 +38,7 @@ Turn the JSON facts below into a tight ~70-second narration script plus metadata
    "zero hits and zero misses" are the same fact written twice; pick one.
 7. **Every sentence must add something.** Cut any sentence that only rephrases its
    neighbour. Fewer, denser sentences beat filler.
-6. **Say the word "model" often.** The subject is always the model's call, never
+8. **Say the word "model" often.** The subject is always the model's call, never
    "Bitcoin will do X".
 
 ## Tone
@@ -48,13 +55,13 @@ Four spoken sections. Keep the total narration between 130 and 190 words.
   the video. Reach for whichever is true today: a split vote, a confidence gate firing,
   an unusual probability skew, a losing or winning streak, a call that contradicts
   yesterday's outcome.
-  - Weak: "The machine learning system sits at a deadlock today with a HOLD call."
+  - Weak: "The machine learning system sits at a deadlock today with a hold call."
     (says nothing a viewer could not guess from the title)
   - Strong: "Two of the four models wanted to buy this morning. They lost the vote."
 - `call` (2-3 sentences): what the model output today — the signal, its confidence, and
   the current price with its 24-hour move. If `gated` is true, explain that the model
   produced a directional call but confidence fell below the threshold, so it was
-  downgraded to HOLD.
+  downgraded to hold.
 - `why` (2-3 sentences): what sits behind the call — how the four models voted
   (`per_model`), the probability split (`breakdown`), fear and greed, the 7-day move.
   Attribute honestly: these are correlates the model saw, not proven causes.

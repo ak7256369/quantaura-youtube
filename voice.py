@@ -29,7 +29,36 @@ SAMPLE_RATE_FALLBACK = 24000
 _DECIMAL_POINT = re.compile(r"(?<=\d)\.(?=\d)")
 
 
+# espeak (Kokoro's phonemiser) guesses whether a capitalised word is an
+# abbreviation. Inside a sentence it decides BUY, HIT, WIN, LOW and OUT are, and
+# spells them: "voted BUY" was published on 2026-12-23 as "voted bee-you-why".
+# The scriptwriter is told not to write capitals but copies them from the facts
+# anyway, so every capitalised word is lowercased here unless it is listed below
+# as something that really is said letter by letter.
+_ALL_CAPS = re.compile(r"\b[A-Z]{2,}\b")
+_INITIALISMS = {
+    "LSTM", "KAN", "XGB", "BTC", "ETH", "BNB", "SOL", "XRP", "ADA", "AI", "ML",
+    "API", "ETF", "USD", "US", "UK", "EU", "UTC", "GMT", "RSI", "EMA", "SMA",
+    "MACD", "ATR", "ADX", "CPI", "GDP", "CEO", "SEC", "FYP",
+}
+
+# Names espeak gets wrong even when the script writes them as instructed: a
+# spaced "K A N" reads its A as the article ("kay uh en"), and USDT is read as
+# the word "ust".
+_NAMES = (
+    (re.compile(r"\bK[ .-]?A[ .-]?N\b|\bkan\b"), "KAN"),
+    (re.compile(r"\blstm\b"), "LSTM"),
+    (re.compile(r"\b(?:BTC|Bitcoin)\s*/\s*USDT\b"), "Bitcoin"),
+    (re.compile(r"\bUSDT\b"), "U S D T"),
+)
+
+
 def speakable(text: str) -> str:
+    """The synthesiser's version of a sentence. Captions keep the original."""
+    for pattern, spoken in _NAMES:
+        text = pattern.sub(spoken, text)
+    text = _ALL_CAPS.sub(
+        lambda m: m[0] if m[0] in _INITIALISMS else m[0].lower(), text)
     return _DECIMAL_POINT.sub(" point ", text)
 
 

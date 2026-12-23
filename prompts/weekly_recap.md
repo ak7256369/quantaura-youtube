@@ -26,6 +26,9 @@ Turn the WEEK FACTS below into narration for these spoken sections, plus metadat
      WEEK FACTS exactly.
    - Model names spoken: "the L S T M", "the transformer", "the gradient boosted
      model", "the K A N".
+   - **Never write a word in ALL-CAPS in `sections`.** The voice spells capitals out:
+     `BUY` is spoken as "bee-you-why". WEEK FACTS gives the calls as `BUY`, `SELL` and
+     `HOLD`; in narration always write `buy`, `sell`, `hold`.
    - Weekdays spoken naturally: "On Monday the model said hold."
 6. **Never state the same fact twice across sections.**
 7. **Every sentence adds something.** Cut anything that rephrases a neighbour.
