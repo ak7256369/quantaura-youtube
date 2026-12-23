@@ -1,0 +1,88 @@
+name: Republish a corrected daily video
+
+# Manual only. Attach the corrected mp4 to a DRAFT release (drafts are not
+# public), then run this with the release tag and the day being corrected.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Day being corrected (YYYY-MM-DD)'
+        required: true
+      original_run_id:
+        description: 'Actions run that published the original (artifact kept 7 days)'
+        required: true
+      release_tag:
+        description: 'Draft release holding the corrected mp4'
+        required: true
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  republish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DATE: ${{ inputs.date }}
+      ORIGINAL_RUN_ID: ${{ inputs.original_run_id }}
+      RELEASE_TAG: ${{ inputs.release_tag }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch the original metadata and the corrected video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          gh run download "$ORIGINAL_RUN_ID" --dir _restore --pattern 'video-*'
+          mkdir -p build
+          cp _restore/*/{snapshot.json,script.json,thumbnail.jpg} build/
+          gh release download "$RELEASE_TAG" --pattern '*.mp4' --output build/video.mp4
+          sha256sum build/video.mp4
+
+      - name: Upload and update the blog post
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python republish.py --date "$DATE" --video build/video.mp4
+
+      - name: Commit the new link
+        run: |
+          set -e
+          git config user.name  "quantaura-channel[bot]"
+          git config user.email "channel@quantaura.tech"
+          git add state/blog state/runs.jsonl
+          git checkout -- .                 # derived scoreboard file; keep the rebase clean
+          git commit -m "republish $DATE with a corrected video"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
+
+      # Same artifact name pattern as the daily run, so a later drive_only pass
+      # finds the corrected file through this run's id.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-republish-${{ github.run_number }}
+          path: |
+            build/*.mp4
+            build/*.jpg
+            build/*.json
+          retention-days: 7
+          if-no-files-found: ignore
