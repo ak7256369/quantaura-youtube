@@ -1,0 +1,142 @@
+{
+  "slug": "bitcoin-model-week-2026-52",
+  "iso_year": 2026,
+  "iso_week": 52,
+  "title": "Bitcoin AI Model Review — Week 52: 0 of 6 Calls Correct",
+  "meta_description": "Week 52 graded: 0 of 6 Bitcoin calls correct (0%). All-time: 34.8% over 138 public calls. Paper portfolio -1.5% vs holding.",
+  "published_at": "2026-12-27T23:45:26+00:00",
+  "updated_at": "2026-12-27T23:45:26+00:00",
+  "date_range": "2026-12-21 to 2026-12-26",
+  "week": {
+    "resolved": 6,
+    "hits": 0,
+    "misses": 6,
+    "accuracy_pct": 0.0,
+    "days": [
+      {
+        "weekday": "Monday",
+        "date": "2026-12-21",
+        "signal": "HOLD",
+        "confidence_pct": 63.6,
+        "gated": false,
+        "change_pct": -2.83,
+        "correct": false
+      },
+      {
+        "weekday": "Tuesday",
+        "date": "2026-12-22",
+        "signal": "HOLD",
+        "confidence_pct": 58.7,
+        "gated": false,
+        "change_pct": 6.21,
+        "correct": false
+      },
+      {
+        "weekday": "Wednesday",
+        "date": "2026-12-23",
+        "signal": "BUY",
+        "confidence_pct": 57.3,
+        "gated": false,
+        "change_pct": -1.1,
+        "correct": false
+      },
+      {
+        "weekday": "Thursday",
+        "date": "2026-12-24",
+        "signal": "HOLD",
+        "confidence_pct": 50.8,
+        "gated": false,
+        "change_pct": 4.94,
+        "correct": false
+      },
+      {
+        "weekday": "Friday",
+        "date": "2026-12-25",
+        "signal": "BUY",
+        "confidence_pct": 90.9,
+        "gated": false,
+        "change_pct": 0.92,
+        "correct": false
+      },
+      {
+        "weekday": "Saturday",
+        "date": "2026-12-26",
+        "signal": "BUY",
+        "confidence_pct": 92.2,
+        "gated": false,
+        "change_pct": -1.23,
+        "correct": false
+      }
+    ]
+  },
+  "alltime": {
+    "resolved": 138,
+    "hits": 48,
+    "misses": 90,
+    "accuracy_pct": 34.8
+  },
+  "portfolio": {
+    "value_usd": 9846.79,
+    "return_pct": -1.53,
+    "hold_return_pct": -23.65,
+    "vs_hold_pct": 22.12,
+    "fees_paid_usd": 207.68,
+    "trades": 13,
+    "position": "BTC"
+  },
+  "narrative": {
+    "intro": [
+      "This weekly recap covers the period from 2026-12-21 to 2026-12-26, where the model delivered a brutal performance of 0 hits out of 6 resolved calls.",
+      "That translates to a week accuracy of 0.0 percent as every single evaluation failed to land.",
+      "This catastrophic run has extended our active miss streak to 11 consecutive wrong calls."
+    ],
+    "days": [
+      "On Monday the model issued a hold signal at 63.6 percent confidence, but market price dropped negative 2.83 percent.",
+      "By Wednesday it switched to a buy call with 57.3 percent confidence, yet Bitcoin slipped negative 1.1 percent.",
+      "On Thursday the system returned to a hold recommendation at 50.8 percent confidence right before price surged 4.94 percent.",
+      "Heading into Friday the model flashed a buy signal with high confidence of 90.9 percent, only for price to gain just 0.92 percent.",
+      "On Saturday confidence peaked at 92.2 percent for another buy call, but the price reversed down negative 1.23 percent."
+    ],
+    "spotlight": [
+      "The most notable call occurred on Tuesday 2026-12-22 when the system predicted a hold.",
+      "The model held a confidence level of 58.7 percent for that session.",
+      "Instead of staying within expected bounds, Bitcoin surged by 6.21 percent during that window.",
+      "That call was completely wrong and graded as a clear miss for our tracking."
+    ],
+    "trend": [
+      "Across the entire week, every single evaluation evaluated over a 24 hours horizon failed to capture market direction.",
+      "The model struggled to align signals against price shifts relative to the flat band threshold of 1.0 percent.",
+      "With zero gated days recorded, the system remained active through all six volatile sessions."
+    ],
+    "portfolio": [
+      "Starting from an initial balance of 10000.0 dollars over 139 days, the paper strategy is currently valued at 9846.79 dollars.",
+      "That reflects an active strategy return of negative 1.53 percent after accounting for 13 total trades.",
+      "A passive buy and hold strategy finished at 7634.62 dollars, which equals a benchmark return of negative 23.65 percent.",
+      "Consequently, the active strategy shows a relative performance of 22.12 percent versus holding despite incurring 207.68 dollars in trading fees."
+    ],
+    "record": [
+      "Looking at the broader dataset, the model has completed 138 resolved signals across its entire trading history.",
+      "Out of those, it recorded 48 hits and 90 misses, which yields an overall accuracy of 34.8 percent.",
+      "Performance varies significantly by signal type, with hold calls reaching 52.7 percent accuracy over 55 attempts while buy calls hit 24.0 percent across 25 attempts.",
+      "Meanwhile, sell signals generated an accuracy of 22.4 percent across 58 evaluations, demonstrating how poorly directional calls have fared."
+    ]
+  },
+  "research": {
+    "title": "How the models keep learning without forgetting",
+    "bullets": [
+      "Continuous fine-tuning",
+      "Replay buffers anchor history",
+      "A gate blocks regressions"
+    ],
+    "paragraphs": [
+      "The models fine tune on fresh market data around the clock. A replay buffer keeps old training data in the mix, so adapting to this month cannot erase what two years of history taught them.",
+      "Any update that scores worse than the current model is rejected outright.",
+      "Catastrophic forgetting is the failure that guards against. A model tuned only on the last month becomes an expert on the last month and a novice everywhere else."
+    ]
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=Xubu4ShFtVM"
+}

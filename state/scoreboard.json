@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-27T00:23:34+00:00",
+  "updated_at": "2026-12-27T23:31:38+00:00",
   "total_calls": 139,
-  "resolved_calls": 137,
-  "pending_calls": 2,
+  "resolved_calls": 138,
+  "pending_calls": 1,
   "hits": 48,
-  "misses": 89,
-  "accuracy_pct": 35.0,
-  "accuracy_30d_pct": 21.4,
+  "misses": 90,
+  "accuracy_pct": 34.8,
+  "accuracy_30d_pct": 17.9,
   "resolved_30d": 28,
   "streak": {
     "kind": "miss",
-    "length": 10
+    "length": 11
   },
   "by_signal": {
     "BUY": {
-      "n": 24,
-      "accuracy_pct": 25.0
+      "n": 25,
+      "accuracy_pct": 24.0
     },
     "HOLD": {
       "n": 55,
@@ -27,21 +27,21 @@
     }
   },
   "last_resolved": {
-    "date": "2026-12-25",
-    "made_at": "2026-12-25T01:06:24+00:00",
-    "made_at_ms": 1798160784000,
+    "date": "2026-12-26",
+    "made_at": "2026-12-26T00:56:50+00:00",
+    "made_at_ms": 1798246610000,
     "symbol": "BTCUSDT",
     "signal": "BUY",
     "signal_raw": "BUY",
     "gated": false,
-    "confidence": 90.9,
-    "price": 49363.13,
+    "confidence": 92.2,
+    "price": 49930.77,
     "horizon_hours": 24,
     "flat_band_pct": 1.0,
     "resolved": true,
-    "resolved_at": "2026-12-26T01:07:55+00:00",
-    "price_then": 49818.06,
-    "change_pct": 0.92,
+    "resolved_at": "2026-12-27T23:31:38+00:00",
+    "price_then": 49316.97,
+    "change_pct": -1.23,
     "correct": false
   },
   "flat_band_pct": 1.0,
