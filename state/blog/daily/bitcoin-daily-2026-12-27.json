@@ -1,0 +1,72 @@
+{
+  "slug": "bitcoin-daily-2026-12-27",
+  "post_type": "daily",
+  "iso_year": 2026,
+  "iso_week": 52,
+  "title": "Bitcoin AI Call — 2026-12-27: BUY at 56% Confidence",
+  "meta_description": "Bitcoin AI model call for 2026-12-27: BUY at 56% confidence. BTC trading at $49,414. All-time record: 35% over 137 public calls.",
+  "published_at": "2026-12-27T00:29:00+00:00",
+  "updated_at": "2026-12-27T00:29:00+00:00",
+  "date_range": "2026-12-27",
+  "signal": "BUY",
+  "signal_raw": "BUY",
+  "confidence_pct": 56.5,
+  "gated": false,
+  "change_pct": -1.0,
+  "per_model": {
+    "lstm": "BUY",
+    "xgboost": "HOLD",
+    "transformer": "BUY",
+    "kan": "HOLD"
+  },
+  "weights": {
+    "kan": 0.2585,
+    "lstm": 0.251,
+    "transformer": 0.2528,
+    "xgboost": 0.2378
+  },
+  "fear_greed": {
+    "value": 16,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "The model is on a ten‑call losing streak.",
+      "The model issued a buy signal with fifty‑six point five percent confidence.",
+      "Bitcoin trades at forty‑nine thousand four hundred fourteen dollars, down one point zero percent in the past twenty‑four hours."
+    ],
+    "days": [
+      "Two models voted buy and two voted hold.",
+      "The probability split is fifty‑six point five percent buy, forty‑two percent hold, and one point six percent sell.",
+      "Fear greed index reads sixteen, labeled extreme fear, and the seven‑day move is plus five point thirteen percent."
+    ],
+    "trend": [
+      "The last resolved call on December twenty‑five was buy, moved up zero point nine two percent, and was incorrect.",
+      "Overall the model has forty‑eight hits out of one hundred thirty‑seven resolved calls, a thirty‑five percent accuracy."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 137,
+    "hits": 48,
+    "misses": 89,
+    "accuracy_pct": 35.0
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=3T3pwFsiA7I"
+}
