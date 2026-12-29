@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T01:33:47+00:00",
+  "updated_at": "2026-12-29T03:29:19+00:00",
   "total_calls": 141,
   "resolved_calls": 140,
   "pending_calls": 1,
   "hits": 49,
   "misses": 91,
   "accuracy_pct": 35.0,
-  "accuracy_30d_pct": 20.7,
-  "resolved_30d": 29,
+  "accuracy_30d_pct": 21.4,
+  "resolved_30d": 28,
   "streak": {
     "kind": "hit",
     "length": 1
@@ -52,11 +52,11 @@
     "policy": "BUY = fully long, SELL = fully in cash, HOLD = unchanged",
     "since": "2026-08-05",
     "days": 141,
-    "value_usd": 9764.76,
-    "return_pct": -2.35,
-    "hold_value_usd": 7571.02,
-    "hold_return_pct": -24.29,
-    "vs_hold_pct": 21.94,
+    "value_usd": 9758.75,
+    "return_pct": -2.41,
+    "hold_value_usd": 7566.36,
+    "hold_return_pct": -24.34,
+    "vs_hold_pct": 21.92,
     "fees_paid_usd": 207.68,
     "trades": 13,
     "position": "BTC",
@@ -1043,9 +1043,9 @@
       },
       {
         "date": "2026-12-29",
-        "value": 9764.76,
-        "hold": 7571.02,
-        "price": 49002.24,
+        "value": 9758.75,
+        "hold": 7566.36,
+        "price": 48972.08,
         "signal": "HOLD"
       }
     ]
