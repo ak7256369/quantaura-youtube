@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T00:37:57+00:00",
-  "total_calls": 140,
-  "resolved_calls": 139,
+  "updated_at": "2026-12-29T01:33:47+00:00",
+  "total_calls": 141,
+  "resolved_calls": 140,
   "pending_calls": 1,
-  "hits": 48,
+  "hits": 49,
   "misses": 91,
-  "accuracy_pct": 34.5,
-  "accuracy_30d_pct": 17.2,
+  "accuracy_pct": 35.0,
+  "accuracy_30d_pct": 20.7,
   "resolved_30d": 29,
   "streak": {
-    "kind": "miss",
-    "length": 12
+    "kind": "hit",
+    "length": 1
   },
   "by_signal": {
     "BUY": {
@@ -18,8 +18,8 @@
       "accuracy_pct": 23.1
     },
     "HOLD": {
-      "n": 55,
-      "accuracy_pct": 52.7
+      "n": 56,
+      "accuracy_pct": 53.6
     },
     "SELL": {
       "n": 58,
@@ -27,22 +27,22 @@
     }
   },
   "last_resolved": {
-    "date": "2026-12-27",
-    "made_at": "2026-12-27T00:23:34+00:00",
-    "made_at_ms": 1798331014000,
+    "date": "2026-12-28",
+    "made_at": "2026-12-28T00:37:56+00:00",
+    "made_at_ms": 1798418276000,
     "symbol": "BTCUSDT",
-    "signal": "BUY",
-    "signal_raw": "BUY",
+    "signal": "HOLD",
+    "signal_raw": "HOLD",
     "gated": false,
-    "confidence": 56.5,
-    "price": 49413.89,
+    "confidence": 58.9,
+    "price": 49202.97,
     "horizon_hours": 24,
     "flat_band_pct": 1.0,
     "resolved": true,
-    "resolved_at": "2026-12-28T00:37:57+00:00",
-    "price_then": 49242.31,
-    "change_pct": -0.35,
-    "correct": false
+    "resolved_at": "2026-12-29T01:33:47+00:00",
+    "price_then": 49044.75,
+    "change_pct": -0.32,
+    "correct": true
   },
   "flat_band_pct": 1.0,
   "horizon_hours": 24,
@@ -51,12 +51,12 @@
     "fee_pct_per_side": 0.15,
     "policy": "BUY = fully long, SELL = fully in cash, HOLD = unchanged",
     "since": "2026-08-05",
-    "days": 140,
-    "value_usd": 9804.76,
-    "return_pct": -1.95,
-    "hold_value_usd": 7602.03,
-    "hold_return_pct": -23.98,
-    "vs_hold_pct": 22.03,
+    "days": 141,
+    "value_usd": 9764.76,
+    "return_pct": -2.35,
+    "hold_value_usd": 7571.02,
+    "hold_return_pct": -24.29,
+    "vs_hold_pct": 21.94,
     "fees_paid_usd": 207.68,
     "trades": 13,
     "position": "BTC",
@@ -1039,6 +1039,13 @@
         "value": 9804.76,
         "hold": 7602.03,
         "price": 49202.97,
+        "signal": "HOLD"
+      },
+      {
+        "date": "2026-12-29",
+        "value": 9764.76,
+        "hold": 7571.02,
+        "price": 49002.24,
         "signal": "HOLD"
       }
     ]
