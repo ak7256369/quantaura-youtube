@@ -1,0 +1,74 @@
+{
+  "slug": "bitcoin-daily-2027-01-01",
+  "post_type": "daily",
+  "iso_year": 2027,
+  "iso_week": 53,
+  "title": "Bitcoin AI Call — 2027-01-01: HOLD at 67% Confidence",
+  "meta_description": "Bitcoin AI model call for 2027-01-01: HOLD at 67% confidence. BTC trading at $49,228. All-time record: 34% over 143 public calls.",
+  "published_at": "2027-01-01T01:52:28+00:00",
+  "updated_at": "2027-01-01T01:52:28+00:00",
+  "date_range": "2027-01-01",
+  "signal": "HOLD",
+  "signal_raw": "HOLD",
+  "confidence_pct": 66.7,
+  "gated": false,
+  "change_pct": -3.2,
+  "per_model": {
+    "lstm": "HOLD",
+    "xgboost": "HOLD",
+    "transformer": "HOLD",
+    "kan": "HOLD"
+  },
+  "weights": {
+    "kan": 0.3036,
+    "lstm": 0.2093,
+    "transformer": 0.262,
+    "xgboost": 0.2251
+  },
+  "fear_greed": {
+    "value": 19,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "All four architectures in the ensemble voted unanimously to hold this morning, refusing to take a directional bet on Bitcoin.",
+      "Today the primary model issued an ungated hold with 66.7 percent confidence.",
+      "That cleared the 55.0 percent threshold required for the signal.",
+      "Bitcoin traded at 49,228 dollars after logging a 24-hour move of -3.2 percent."
+    ],
+    "days": [
+      "The L S T M, the transformer, the gradient boosted model, and the K A N each submitted matching hold recommendations.",
+      "In the probability breakdown, the remaining weight gave buy 28.3 percent and sell 5 percent.",
+      "The models processed an extreme fear reading of 19 alongside a 7-day move of -0.29 percent."
+    ],
+    "trend": [
+      "Yesterday, the model issued a buy call that proved incorrect after a price move of -4.32 percent.",
+      "That result pushed the system into an active streak of 3 misses.",
+      "Across 143 lifetime resolved calls, the model maintains an accuracy rate of 34.3 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 143,
+    "hits": 49,
+    "misses": 94,
+    "accuracy_pct": 34.3
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": "https://www.youtube.com/watch?v=nOU-CEeJeGQ"
+}

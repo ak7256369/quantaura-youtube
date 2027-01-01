@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-31T01:48:49+00:00",
-  "total_calls": 143,
-  "resolved_calls": 142,
+  "updated_at": "2027-01-01T01:48:20+00:00",
+  "total_calls": 144,
+  "resolved_calls": 143,
   "pending_calls": 1,
   "hits": 49,
-  "misses": 93,
-  "accuracy_pct": 34.5,
+  "misses": 94,
+  "accuracy_pct": 34.3,
   "accuracy_30d_pct": 17.2,
   "resolved_30d": 29,
   "streak": {
     "kind": "miss",
-    "length": 2
+    "length": 3
   },
   "by_signal": {
     "BUY": {
-      "n": 26,
-      "accuracy_pct": 23.1
+      "n": 27,
+      "accuracy_pct": 22.2
     },
     "HOLD": {
       "n": 58,
@@ -27,21 +27,21 @@
     }
   },
   "last_resolved": {
-    "date": "2026-12-30",
-    "made_at": "2026-12-30T01:47:18+00:00",
-    "made_at_ms": 1798595238000,
+    "date": "2026-12-31",
+    "made_at": "2026-12-31T01:30:34+00:00",
+    "made_at_ms": 1798680634000,
     "symbol": "BTCUSDT",
-    "signal": "HOLD",
-    "signal_raw": "HOLD",
+    "signal": "BUY",
+    "signal_raw": "BUY",
     "gated": false,
-    "confidence": 67.8,
-    "price": 48241.22,
+    "confidence": 58.2,
+    "price": 51383.02,
     "horizon_hours": 24,
     "flat_band_pct": 1.0,
     "resolved": true,
-    "resolved_at": "2026-12-31T01:48:49+00:00",
-    "price_then": 50769.66,
-    "change_pct": 5.24,
+    "resolved_at": "2027-01-01T01:48:20+00:00",
+    "price_then": 49164.6,
+    "change_pct": -4.32,
     "correct": false
   },
   "flat_band_pct": 1.0,
@@ -51,12 +51,12 @@
     "fee_pct_per_side": 0.15,
     "policy": "BUY = fully long, SELL = fully in cash, HOLD = unchanged",
     "since": "2026-08-05",
-    "days": 143,
-    "value_usd": 10239.18,
-    "return_pct": 2.39,
-    "hold_value_usd": 7938.86,
-    "hold_return_pct": -20.61,
-    "vs_hold_pct": 23.0,
+    "days": 144,
+    "value_usd": 9809.78,
+    "return_pct": -1.9,
+    "hold_value_usd": 7605.93,
+    "hold_return_pct": -23.94,
+    "vs_hold_pct": 22.04,
     "fees_paid_usd": 207.68,
     "trades": 13,
     "position": "BTC",
@@ -1061,6 +1061,13 @@
         "hold": 7938.86,
         "price": 51383.02,
         "signal": "BUY"
+      },
+      {
+        "date": "2027-01-01",
+        "value": 9809.78,
+        "hold": 7605.93,
+        "price": 49228.16,
+        "signal": "HOLD"
       }
     ]
   }
