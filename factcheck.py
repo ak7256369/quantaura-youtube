@@ -29,6 +29,12 @@ from scriptwriter import all_sentences
 _SAFE_INTEGERS = set(range(0, 13))
 _NUMBER_RE = re.compile(r"\d+(?:,\d{3})*(?:\.\d+)?")
 
+# A fact can carry a number in its name: accuracy_30d_pct *is* the 30-day
+# accuracy, but 30 is never a value. Without this, every truthful "30-day
+# accuracy" was rejected as invented, which cost the 2026-12-21 video.
+_WINDOW_KEY_RE = re.compile(r"(?:^|_)(\d+)([dh])(?:_|$)")
+_WINDOW_UNIT_RE = re.compile(r"[\s-]*(d|h)(?:ays?|ours?|rs?)?\b", re.IGNORECASE)
+
 
 # ── 1. Banned phrases ─────────────────────────────────────────────────────────
 
@@ -83,16 +89,36 @@ def _numbers_in(value) -> set[float]:
     return found
 
 
+def _windows_in(value) -> set[tuple[int, str]]:
+    """Time windows named by non-null facts, e.g. {(30, "d"), (24, "h")}."""
+    found: set[tuple[int, str]] = set()
+    if isinstance(value, dict):
+        for k, v in value.items():
+            if v is not None:
+                found |= {(int(n), u) for n, u in _WINDOW_KEY_RE.findall(str(k))}
+                found |= _windows_in(v)
+    elif isinstance(value, list):
+        for v in value:
+            found |= _windows_in(v)
+    return found
+
+
 def check_numbers(script: dict, facts: dict) -> list[str]:
     allowed = _numbers_in(facts)
+    windows = _windows_in(facts)
     problems = []
     seen: set[float] = set()
 
     for sentence in all_sentences(script):
-        for tok in _NUMBER_RE.findall(sentence):
+        for m in _NUMBER_RE.finditer(sentence):
+            tok = m[0]
             try:
                 n = float(tok.replace(",", ""))
             except ValueError:
+                continue
+            # Only as a window: "30 days" passes, "30 percent" does not.
+            unit = _WINDOW_UNIT_RE.match(sentence, m.end())
+            if unit and (n, unit[1].lower()) in windows:
                 continue
             if n in seen:
                 continue

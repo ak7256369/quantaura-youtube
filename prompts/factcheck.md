@@ -24,6 +24,9 @@ Flag a problem when **any** of the following is true:
 6. **Direction mismatch** — the signal, gated status, per-model votes, or the outcome of
    the last graded call is stated differently from FACTS.
 
+A window in a fact's name is part of FACTS: `accuracy_30d_pct` supports "30-day accuracy"
+and "over the last 30 days", `change_7d_pct` supports "over the week". Do not flag those.
+
 Do not flag: wording you merely dislike, ordinary tone, sentence length, repeated words,
 or numbers that match FACTS exactly.
 
