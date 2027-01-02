@@ -1,14 +1,15 @@
-"""Publish a corrected file for a day whose video already went out.
+"""Publish a finished file for a day outside the normal run: either a corrected
+video, or one that rendered but failed to upload.
 
 YouTube cannot swap the file behind a published video, so a fix means a new
 upload. This one reuses the original run's title, description, tags and
 thumbnail, then points that day's blog post at the new video. The scoreboard is
-not touched, and the old video is left for a human to hide in YouTube Studio.
+not touched, and any old video is left for a human to hide in YouTube Studio.
 
 Run by .github/workflows/republish-video.yml, which puts the original run's
-artifact in build/ and the corrected mp4 at --video.
+artifact in build/ and the mp4 to publish at --video.
 
-    python republish.py --date 2026-12-23 --video fixed.mp4 [--check]
+    python republish.py --date 2026-12-23 --video fixed.mp4 [--replace] [--check]
 """
 from __future__ import annotations
 
@@ -28,6 +29,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--date", required=True)
     ap.add_argument("--video", required=True, type=Path)
+    ap.add_argument("--replace", action="store_true",
+                    help="the day already has a video and this corrects it")
     ap.add_argument("--check", action="store_true", help="print the metadata, upload nothing")
     args = ap.parse_args()
 
@@ -39,6 +42,8 @@ def main() -> int:
         raise PipelineAbort("Missing the snapshot, script, blog post or video")
     if snapshot["date"] != args.date:
         raise PipelineAbort(f"build/ holds {snapshot['date']}, not {args.date}")
+    if post.get("video_url") and not args.replace:
+        raise PipelineAbort(f"{args.date} already has a video: {post['video_url']}")
     if post.get("replaced_video_url"):
         raise PipelineAbort(f"{args.date} was already republished: {post['video_url']}")
 
@@ -64,7 +69,7 @@ def main() -> int:
     record_run("published", "republish", script["title"],
                {"date": args.date, "url": url, "replaces": old,
                 "signal": snapshot["signal"], "run_id": os.environ.get("GITHUB_RUN_ID")})
-    log.info(f"Done: {url} replaces {old}")
+    log.info(f"Done: {url}" + (f" replaces {old}" if old else ""))
     return 0
 
 

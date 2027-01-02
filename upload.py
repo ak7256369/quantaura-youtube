@@ -155,7 +155,10 @@ def publish(video: Path, thumb: Path | None, *, title: str, description: str,
     response = None
     try:
         while response is None:
-            status, response = request.next_chunk()
+            # Retries 5xx with exponential backoff. One "Internal error" from
+            # YouTube cost the 2027-01-02 video. Safe to repeat: no video exists
+            # until the resumable session completes, and a session resumes.
+            status, response = request.next_chunk(num_retries=6)
             if status:
                 log.info(f"  {int(status.progress() * 100)}% uploaded")
     except Exception as e:                                       # noqa: BLE001

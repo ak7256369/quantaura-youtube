@@ -1,7 +1,10 @@
 name: Republish a corrected daily video
 
-# Manual only. Attach the corrected mp4 to a DRAFT release (drafts are not
-# public), then run this with the release tag and the day being corrected.
+# Manual only. Two uses:
+#   - the upload failed: leave release_tag empty, and the original run's own mp4
+#     is published;
+#   - the video was wrong: attach the corrected mp4 to a DRAFT release (drafts
+#     are not public) and give its tag.
 on:
   workflow_dispatch:
     inputs:
@@ -12,8 +15,8 @@ on:
         description: 'Actions run that published the original (artifact kept 7 days)'
         required: true
       release_tag:
-        description: 'Draft release holding the corrected mp4'
-        required: true
+        description: 'Draft release holding a corrected mp4 (empty = use the original file)'
+        required: false
 
 concurrency:
   group: daily-video
@@ -50,7 +53,11 @@ jobs:
           gh run download "$ORIGINAL_RUN_ID" --dir _restore --pattern 'video-*'
           mkdir -p build
           cp _restore/*/{snapshot.json,script.json,thumbnail.jpg} build/
-          gh release download "$RELEASE_TAG" --pattern '*.mp4' --output build/video.mp4
+          if [ -n "$RELEASE_TAG" ]; then
+            gh release download "$RELEASE_TAG" --pattern '*.mp4' --output build/video.mp4
+          else
+            cp _restore/*/video.mp4 build/video.mp4
+          fi
           sha256sum build/video.mp4
 
       - name: Upload and update the blog post
@@ -58,7 +65,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python republish.py --date "$DATE" --video build/video.mp4
+        run: python republish.py --date "$DATE" --video build/video.mp4 ${RELEASE_TAG:+--replace}
 
       - name: Commit the new link
         run: |

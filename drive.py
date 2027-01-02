@@ -151,7 +151,21 @@ def _fit(lines: list[str]) -> str:
 
 # ── Drive ─────────────────────────────────────────────────────────────────────
 
-def ensure_folder(service) -> str:
+def _pinned_folder_ok(service, folder_id: str) -> bool:
+    """False when the pinned folder was deleted or is in the trash. Listing a
+    missing folder returns an empty result rather than an error, so it has to be
+    asked for directly: a deleted folder went unnoticed from 2026-12-11."""
+    from googleapiclient.errors import HttpError
+    try:
+        meta = service.files().get(fileId=folder_id, fields="id,trashed").execute()
+    except HttpError as e:
+        if e.resp.status == 404:
+            return False
+        raise
+    return not meta.get("trashed")
+
+
+def ensure_folder(service, create: bool = True) -> str:
     """The folder this app owns, found or created.
 
     Pinning GDRIVE_FOLDER_ID is optional. Without it the folder is looked up by
@@ -163,7 +177,10 @@ def ensure_folder(service) -> str:
     cfg = config().get("drive") or {}
     pinned = env("GDRIVE_FOLDER_ID") or cfg.get("folder_id")
     if pinned:
-        return pinned
+        if _pinned_folder_ok(service, pinned):
+            return pinned
+        log.warning("  The pinned GDRIVE_FOLDER_ID folder was deleted or is in the "
+                    "trash — using the folder by name instead")
 
     name = cfg.get("folder_name") or "QuantAura daily videos"
     safe = name.replace("\\", "\\\\").replace("'", "\\'")
@@ -173,6 +190,8 @@ def ensure_folder(service) -> str:
     ).execute().get("files", [])
     if found:
         return found[0]["id"]
+    if not create:
+        raise PipelineAbort(f"No Drive folder '{name}' yet — the next mirror creates it")
 
     folder = service.files().create(
         body={"name": name, "mimeType": FOLDER_MIME}, fields="id").execute()
@@ -206,7 +225,7 @@ def check() -> bool:
             cap = int(quota["limit"]) / (1 << 30)
             log.info(f"  Drive storage: {used:.1f} / {cap:.0f} GB used")
 
-        folder_id = ensure_folder(service)
+        folder_id = ensure_folder(service, create=False)
         files = service.files().list(
             q=f"'{folder_id}' in parents and trashed=false",
             spaces="drive", orderBy="createdTime desc", pageSize=5,
@@ -271,7 +290,7 @@ def _upload(service, path: Path, folder_id: str, *, name: str, mime: str,
 
     response = None
     while response is None:
-        status, response = request.next_chunk()
+        status, response = request.next_chunk(num_retries=5)
         if status:
             log.info(f"    {int(status.progress() * 100)}%")
     return response
