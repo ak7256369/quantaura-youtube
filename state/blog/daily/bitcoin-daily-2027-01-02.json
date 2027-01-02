@@ -1,0 +1,73 @@
+{
+  "slug": "bitcoin-daily-2027-01-02",
+  "post_type": "daily",
+  "iso_year": 2027,
+  "iso_week": 53,
+  "title": "Bitcoin AI Call — 2027-01-02: SELL at 68% Confidence",
+  "meta_description": "Bitcoin AI model call for 2027-01-02: SELL at 68% confidence. BTC trading at $47,210. All-time record: 34% over 144 public calls.",
+  "published_at": "2027-01-02T02:01:35+00:00",
+  "updated_at": "2027-01-02T02:01:35+00:00",
+  "date_range": "2027-01-02",
+  "signal": "SELL",
+  "signal_raw": "SELL",
+  "confidence_pct": 68.4,
+  "gated": false,
+  "change_pct": -4.01,
+  "per_model": {
+    "lstm": "SELL",
+    "xgboost": "SELL",
+    "transformer": "HOLD",
+    "kan": "SELL"
+  },
+  "weights": {
+    "kan": 0.2504,
+    "lstm": 0.2495,
+    "transformer": 0.2513,
+    "xgboost": 0.2488
+  },
+  "fear_greed": {
+    "value": 12,
+    "classification": "Extreme Fear"
+  },
+  "narrative": {
+    "intro": [
+      "The model entered a 4 call miss streak today with a new sell signal.",
+      "The system issued a sell call for Bitcoin with 68.4 percent confidence over a 24 hour horizon.",
+      "Bitcoin trades at 47,210 dollars after falling 4.01 percent in 24 hours."
+    ],
+    "days": [
+      "The L S T M, the gradient boosted model, and the K A N voted sell, while the transformer voted hold.",
+      "The remaining probability split assigned 27.6 percent to hold and 4 percent to buy.",
+      "This call comes alongside a weekly decline of 4.69 percent and a fear and greed reading of 12."
+    ],
+    "trend": [
+      "Yesterday the model output a hold signal that turned out incorrect after a 4.1 percent price drop.",
+      "The overall record stands at 49 hits and 95 misses across 144 resolved calls.",
+      "That leaves the model with an overall accuracy of 34.0 percent."
+    ]
+  },
+  "week": {
+    "resolved": 0,
+    "hits": 0,
+    "misses": 0,
+    "accuracy_pct": null,
+    "days": []
+  },
+  "alltime": {
+    "resolved": 144,
+    "hits": 49,
+    "misses": 95,
+    "accuracy_pct": 34.0
+  },
+  "portfolio": null,
+  "research": {
+    "title": "",
+    "bullets": [],
+    "paragraphs": []
+  },
+  "scoring": {
+    "horizon_hours": 24,
+    "flat_band_pct": 1.0
+  },
+  "video_url": null
+}
