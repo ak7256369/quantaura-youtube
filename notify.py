@@ -101,8 +101,19 @@ def rendered_only(snapshot: dict, script: dict, path: str, reason: str,
     # "Not uploaded" means not on YouTube. The Drive mirror runs first and is
     # reported separately, so a failed YouTube upload can still leave a
     # perfectly good X post waiting.
+    #
+    # Callers pass the flag itself ("--drive-only ...") when skipping YouTube was
+    # the request, and the error text when an upload failed. Only the second is
+    # a warning: the first used to read as a failed upload on a day whose video
+    # was already live.
+    if reason.startswith("--drive-only"):
+        heading = "📥 Drive copy for X — YouTube was not part of this run"
+    elif reason.startswith("--"):
+        heading = "🎬 Video rendered — upload skipped on request"
+    else:
+        heading = "⚠️ Video rendered but not uploaded to YouTube"
     _send("\n".join([
-        "<b>⚠️ Video rendered but not uploaded to YouTube</b>",
+        f"<b>{heading}</b>",
         f"<b>{_esc(script['title'])}</b>",
         "",
         f"Reason: {_esc(reason)}",
